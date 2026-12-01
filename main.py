@@ -1,4 +1,14 @@
 import os
+import requests
+import time
+
+TOKEN = os.environ["BOT_TOKEN"]import os
+import requests
+import time
+
+TOKEN = os.environ["BOT_TOKEN"]import os
+import requests
+import time
 
 TOKEN = os.environ["BOT_TOKEN"]
 URL = f"https://api.telegram.org/bot{TOKEN}/"
